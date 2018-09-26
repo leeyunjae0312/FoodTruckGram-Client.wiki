@@ -36,7 +36,7 @@ FoodTruckGram앱은 서울시의 푸드트럭 창업과 홍보의 활성화를 �
 클라이언트는 웹서버에 data를 넘겨주고 웹서버는 Database와 연동하여 data를 저장하여 클라이언트가 요청한 data를 전송한다.
 ***
 
-![FoodTruckGram_system_architecture](https://github.com/leeyunjae0312/FoodTruckGram-Client/blob/master/FoodTruckGram.png?raw=true)
+![FoodTruckGram](https://github.com/leeyunjae0312/FoodTruckGram-Client/blob/master/FoodTruckGram.png?raw=true)
 
 ***
 
