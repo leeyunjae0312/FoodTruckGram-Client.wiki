@@ -18,4 +18,7 @@ FoodTruckGram앱은 서울시의 푸드트럭 창업과 홍보의 활성화를 �
 사용자는 자신이 주문한 목록을 볼 수 있고 판매자는 주문받은 목록을 볼 수 있다.
 
 ## 구조
+![FoodTruckGram_system_architecture](https://github.com/leeyunjae0312/FoodTruckGram-Client/blob/master/FoodTruckGram.png?raw=true)
 
+## 서비스 활용대상
+푸드트럭을 이용하는 모든 판매자와 소비자
